@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/cleaning-sofa-majlis-bkhar-hafar-albatin/sitemap.xml
